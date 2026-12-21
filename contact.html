@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – Jessica Wiest</title>
+  <meta name="description" content="Ich freue mich auf unseren Austausch!">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav>
+      <a href="index.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Jessica Wiest" width="182" height="250"></a>
+  </header>
+  <main>
+<header class="page-header">
+  <h1>Contact</h1>
+  <p>Ich freue mich auf unseren Austausch!</p>
+</header>
+<form class="contact" data-mailto="Jessi-W.96@web.de">
+  <label for="name">Name *</label>
+  <input id="name" name="name" type="text" placeholder="Dein Name..." required>
+  <label for="email">Email-Adresse *</label>
+  <input id="email" name="email" type="email" placeholder="Deine Email Adresse..." required>
+  <label for="message">Nachricht *</label>
+  <textarea id="message" name="message" rows="6" placeholder="Deine Nachricht..." required></textarea>
+  <p><button class="button" type="submit">Senden</button></p>
+  <p class="note">Öffnet dein E-Mail-Programm. Oder schreib direkt an <a href="mailto:Jessi-W.96@web.de">Jessi-W.96@web.de</a>.</p>
+</form>
+  </main>
+  <script src="contact.js"></script>
+</body>
+</html>
