@@ -6,7 +6,7 @@ document.querySelector('form.contact').addEventListener('submit', function (e) {
   var f = e.target.elements;
   var name = f.name.value.trim();
   var body = f.message.value.trim() + '\n\n' + name + '\n' + f.email.value.trim();
-  window.location.href = 'mailto:' + e.target.dataset.mailto +
+  window.location.href = 'mailto:' + "jessicawiest@mail.de" +
     '?subject=' + encodeURIComponent('Kontaktanfrage von ' + name) +
     '&body=' + encodeURIComponent(body);
 });
